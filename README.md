@@ -27,3 +27,7 @@ DELETE /tasks/:id
 - Only nginx exposed
 - Persistent volume
 - Non-root container
+
+
+## CI/CD
+GitHub Actions is enabled for Docker image build and push.
